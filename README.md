@@ -1,6 +1,6 @@
 # k-stats-quantile
 
-K1643 · 分位数估计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1643 · 分位数估计 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 线性插值经验分位数估计器，自动过滤 NaN 并校验分位概率 p ∈ [0,1] 与最小样本量。
 
@@ -11,7 +11,7 @@ K1643 · 分位数估计 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import stats_quantile;`：
 
 ```sh
-k add kense-labs/k-stats-quantile --version "^0.1.0"
+k add kense-labs/k-stats-quantile --version "^0.1.1"
 k lock
 k audit
 ```
