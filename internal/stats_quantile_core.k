@@ -1,4 +1,4 @@
-namespace core;
+namespace stats_quantile_core;
 
 import std;
 

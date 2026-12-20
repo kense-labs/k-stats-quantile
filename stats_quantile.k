@@ -2,7 +2,7 @@ namespace stats_quantile;
 
 import std;
 import math;
-import .internal.core;
+import .internal.stats_quantile_core;
 
 struct QuantileResult {
     ok:    bool = false,
@@ -37,7 +37,7 @@ fn quantile(xs: const f64[:], p: f64) -> QuantileResult {
     if n < 1 {
         return QuantileResult { ok: false, rc: 2, .. };
     }
-    core::sort_f64(buf[..], n);
+    stats_quantile_core::sort_f64(buf[..], n);
     let pos = p * ((n - 1) * 1.0);
     var lo: i64 = 0;
     while (lo + 1) < n && ((lo + 1) * 1.0) <= pos { lo += 1; }
